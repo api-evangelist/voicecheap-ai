@@ -64,33 +64,35 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-VoiceCheap is an AI video dubbing and translation platform that enables creators, educators, and businesses to localize content into 70+ languages using voice cloning and lip‑sync technology. It offers managed localization services, supporting various video formats and providing a scalable solution for global reach.
+VoiceCheap is an AI-powered video dubbing and translation platform that enables creators, educators, and businesses to localize their video content into 70+ languages. It offers natural voice cloning, precise lip‑sync, and managed localization services, helping users expand their global reach efficiently.
 
-**Areas:** AI · Video · Dubbing · Translation · Localization · Company
+**Areas:** Video Dubbing · Translation · Subtitle Generation · AI Text‑to‑Speech · Creator Tools
 
 ## VoiceCheap on APIs.io
 
 Everything profiled for VoiceCheap is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/voicecheap-ai/](https://apis.io/providers/voicecheap-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (17)
+### APIs (19)
 
-- [VoiceCheap Account API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-account-api/) — The account API from VoiceCheap — 1 operation(s) for account.
-- [VoiceCheap Folders API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-folders-api/) — The folders API from VoiceCheap — 7 operation(s) for folders.
-- [VoiceCheap Glossary API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-glossary-api/) — The glossary API from VoiceCheap — 7 operation(s) for glossary.
-- [VoiceCheap Images API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-images-api/) — The images API from VoiceCheap — 8 operation(s) for images.
-- [VoiceCheap Projects API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-projects-api/) — The projects API from VoiceCheap — 15 operation(s) for projects.
-- [VoiceCheap Publishing API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-publishing-api/) — The publishing API from VoiceCheap — 4 operation(s) for publishing.
-- [VoiceCheap Requests API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-requests-api/) — The requests API from VoiceCheap — 1 operation(s) for requests.
-- [VoiceCheap Settings API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-settings-api/) — The settings API from VoiceCheap — 4 operation(s) for settings.
-- [VoiceCheap Subtitles API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-subtitles-api/) — The subtitles API from VoiceCheap — 25 operation(s) for subtitles.
-- [VoiceCheap Team API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-team-api/) — The team API from VoiceCheap — 4 operation(s) for team.
-- [VoiceCheap Thumbnails API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-thumbnails-api/) — The thumbnails API from VoiceCheap — 8 operation(s) for thumbnails.
-- [VoiceCheap Transcription API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-transcription-api/) — The transcription API from VoiceCheap — 27 operation(s) for transcription.
-- [VoiceCheap Translations API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-translations-api/) — The translations API from VoiceCheap — 7 operation(s) for translations.
-- [VoiceCheap Tts API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-tts-api/) — The tts API from VoiceCheap — 6 operation(s) for tts.
-- [VoiceCheap Usage API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-usage-api/) — The usage API from VoiceCheap — 4 operation(s) for usage.
-- [VoiceCheap Voices API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-voices-api/) — The voices API from VoiceCheap — 15 operation(s) for voices.
-- [VoiceCheap Webhooks API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-webhooks-api/) — The webhooks API from VoiceCheap — 4 operation(s) for webhooks.
+- [VoiceCheap Account API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-account-api/) — The account API from VoiceCheap, for account.
+- [VoiceCheap Discovery API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-discovery-api/) — The discovery API from VoiceCheap, for discovery.
+- [VoiceCheap Folders API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-folders-api/) — The folders API from VoiceCheap, for folders.
+- [VoiceCheap Glossary API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-glossary-api/) — The glossary API from VoiceCheap, for glossary.
+- [VoiceCheap Images API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-images-api/) — The images API from VoiceCheap, for images.
+- [VoiceCheap OAuth API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-oauth-api/) — The oauth API from VoiceCheap, for oauth.
+- [VoiceCheap Projects API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-projects-api/) — The projects API from VoiceCheap, for projects.
+- [VoiceCheap Publishing API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-publishing-api/) — The publishing API from VoiceCheap, for publishing.
+- [VoiceCheap Requests API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-requests-api/) — The requests API from VoiceCheap, for requests.
+- [VoiceCheap Settings API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-settings-api/) — The settings API from VoiceCheap, for settings.
+- [VoiceCheap Subtitles API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-subtitles-api/) — The subtitles API from VoiceCheap, for subtitles.
+- [VoiceCheap Team API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-team-api/) — The team API from VoiceCheap, for team.
+- [VoiceCheap Thumbnails API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-thumbnails-api/) — The thumbnails API from VoiceCheap, for thumbnails.
+- [VoiceCheap Transcription API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-transcription-api/) — The transcription API from VoiceCheap, for transcription.
+- [VoiceCheap Translations API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-translations-api/) — The translations API from VoiceCheap, for translations.
+- [VoiceCheap Tts API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-tts-api/) — The tts API from VoiceCheap, for tts.
+- [VoiceCheap Usage API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-usage-api/) — The usage API from VoiceCheap, for usage.
+- [VoiceCheap Voices API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-voices-api/) — The voices API from VoiceCheap, for voices.
+- [VoiceCheap Webhooks API](https://apis.io/apis/voicecheap-ai/voicecheap-ai-webhooks-api/) — The webhooks API from VoiceCheap, for webhooks.
 
 ### Published properties
 
@@ -121,6 +123,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [VoiceCheap Authentication](https://apis.io/security/voicecheap-ai/voicecheap-ai-authentication/)
 - [VoiceCheap Domain Security](https://apis.io/security/voicecheap-ai/voicecheap-ai-domain-security/)
 
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [VoiceCheap Scopes](https://apis.io/scopes/voicecheap-ai/voicecheap-ai-scopes/)
+
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
@@ -141,18 +149,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.0** — developing · rubric 0.27.0 · scored 2026-11-28
+**Kin Score 53.3** — developing · rubric 0.30.0 · scored 2026-11-28
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 53.4 |
+| Contract quality | 57.4 |
 | Contract governance | 79.1 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 44.5 |
-| Access clarity | 50.5 |
+| Access clarity | 48.5 |
 
-**Agent readiness 56.5** — agent-ready (gated down from agent-native)
+**Agent readiness 60.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -163,9 +171,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | served (partial credit) |
 | Idempotency | verified |
 | Error Semantics | derived (partial credit) |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | unknown |
+| Event Surface Described | verified |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -178,8 +186,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/voicecheap-ai/](https://apis.io/providers/voicecheap-ai/).
 
